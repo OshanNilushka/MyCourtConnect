@@ -1,0 +1,521 @@
+MyCourtConnect Email Log
+========================
+This file logs emails that couldn't be sent due to email configuration issues.
+Use the links below to complete password resets or other email actions.
+
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 09:28:33
+To: test@example.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=test-token-123
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 09:29:23
+To: oshannilushka27@gmail.com
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 09:31:30
+To: iit22033@std.uwu.ac.lk
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=00695f4f25e310aa7a4a5fc86a29e8166049ad6154b2cee3f303e7fa0837b47e_1762677088
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 09:33:35
+To: iit22033@std.uwu.ac.lk
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=5daf1af1663c54b5968fc56cb9430e167d0ffbe23614ca781036e70a6b1faf56_1762677208
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 09:37:19
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 09:42:08
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 09:42:47
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 09:42:58
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 09:43:23
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 09:58:15
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 09:59:22
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:01:33
+To: oshannilushkast27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=afabd57b10e789f5cb6e257a9d84c945e352b736eb362f99f984b0ca9c96f86a_1762678891
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:15:19
+To: oshannilushka27@gmail.com
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:15:51
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=720583226ae6360f558604b7b85f19488509282e3ad8bc3b206bc79fc9bbb438_1762679749
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:16:56
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=89618827c0bcc7f954d2e645bf546c56be6f017be767a308c0bee6b1daadb29b_1762679814
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:17:27
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=2543ca8c7a832e9148a7badf66db9a5231d759b60d4bace1f3fcbc90467ad710_1762679845
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:17:59
+To: iit22033@std.uwu.ac.lk
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=fe2e0b71e494d27fa7738637b3b0dd34f7f834d0ce233f06123c7188053660d2_1762679877
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:18:01
+To: iit22033@std.uwu.ac.lk
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=5356fb97bba451470b8e3e24f3af704751f73bcbb7781aa4d05b8506363003f0_1762679879
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:25:07
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:26:48
+To: iit22033@std.uwu.ac.lk
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=55f685db5ffcdd28c418ac1e5ad390f114a8a2b4fccac39ce52268fddc3c367d_1762680407
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:27:57
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=26f61ad10f9b2740f418bdc1c4c35abb6562d98a1256c7c63a5e1c258a373c33_1762680476
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:29:16
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=ee6b98931e796e630ca1addf2fbd897e1f8328b87f6cabe4b5ef6ffca5b9f37c_1762680555
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:29:42
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=853ff92b9e448bd407beacbb0df4c65b2976d668bcbc0fabb35b5cd38d51ad39_1762680580
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:32:41
+To: oshannilushka27@gmail.com
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:37:47
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=342820bd8293dd44fa0e79c805c378f5ef416748b7be4a10a2452169dc9a331b_1762681045
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:37:47
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=d8246aff85efc587deed21ea249ab2f409f1126faf590612c0aae3a83d5a53bc_1762681067
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:40:15
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:44:56
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:46:16
+To: oshannilushka27@gmail.com
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:47:18
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:50:25
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:51:08
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:51:42
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 10:54:04
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-09 18:26:46
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=2a86ce9fc3063659863cc4e4bf0b571a74dd08d7820609f513736966fadea1c4_1762709202
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 05:54:29
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=0b081d0b5831bb6e21bb6b0960bf0d3a8f0203903730dd4c331d9b84bb8fa7c8_1762750446
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 05:55:30
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=aafba069eac63054bac27fee6452e24bca9a6e9584afd272c816ae1dbdb5840a_1762750528
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 05:59:12
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 06:05:49
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 06:06:45
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 06:06:51
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 06:07:51
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 06:10:02
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 12:19:46
+To: kasu.madhawa@gmail.com
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 12:26:00
+To: kasu.madhawa@gmail.com
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 12:54:12
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=11efbf17b8b3d02e218b48449f82564fbffc0790ff2293247d4e4a6959f36486_1762775636
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 13:00:46
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=8b1cb3c47ec65a1e489911988cf4e0efb297a6a5ee4af815eb8c844efd076d67_1762776028
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 13:01:01
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=6178f7f08c036d869ae970023705f80aacd783b4d80999f4f4165a235c401508_1762776059
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 13:01:05
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=05fd8571eb8ea531a7f39d57f9ef1714457b1d30740e9988cf23239e5436a87c_1762776063
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 13:01:54
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=8bdb560cff36dbdaa17b5ba0ed11ec466446e9f8863a7f533ffe9bb916cd488b_1762776112
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 13:02:11
+To: iit22033@std.uwu.ac.lk
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=d3ff9be323bdd74e269ed4223322700d055066d0f52190471bd0ecc46e9c3697_1762776129
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 13:06:58
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 13:13:44
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 13:15:07
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 13:20:21
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 13:23:33
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 13:24:24
+To: iit22033@std.uwu.ac.lk
+Subject: Your Lawyer Account Has Been Approved - MyCourtConnect
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 13:29:36
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=7114e289f3d1e4f08e36f19d8074796a5cbc9c934de83070d2ade8fbf5fe344e_1762777754
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 13:30:08
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=b257cb270c3fca8704fa42520ca9c5f1e3cfc0875dbd99688e9098773ecad543_1762777786
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 13:31:24
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=ebc5183dc3babcfbf77a988a692f7725083a75253221e52b71835fb933d400bd_1762777851
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================
+
+=== EMAIL LOG ENTRY ===
+Time: 2025-11-10 13:31:45
+To: oshannilushka27@gmail.com
+Subject: Password Reset Request - MyCourtConnect
+Reset Link: http://localhost/MyCourtConnect/reset_password.php?token=e0a2e1654d255d0c198e57943de1f789629a65b0c5f0e41d3d183e125708d6f9_1762777884
+Status: LOGGED (Email sending failed - check this log for links)
+Note: Email was not actually sent due to configuration issues
+========================

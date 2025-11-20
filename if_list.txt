@@ -1,0 +1,39 @@
+965:                            if ($notif_count > 0): ?>
+981:                                    while ($notification = $notifications_result->fetch_assoc()): ?>
+1069:                <?php if (!empty($tasks)): ?>
+1085:                                    <?php if (isset($task['lawyer_name'])): ?>
+1092:                                <?php if ($task['status'] !== 'completed'): ?>
+1115:                    <?php if ($hasExistingRequest): ?>
+1138:                <?php if (!empty($apprenticeships)): ?>
+1157:                                <?php if($apprenticeship['status'] === 'approved'): ?>
+1183:                <?php if (!empty($assignments)): ?>
+1195:                                    <?php if (isset($assignment['lawyer_name'])): ?>
+1201:                                    <?php if (isset($assignment['created_at'])): ?>
+1248:                                    <?php if($appointment['status'] == 'Pending'): ?>
+1277:                <?php if ($hasExistingRequest): ?>
+1315:                            <?php if ($hasExistingRequest): ?>
+1385:            <?php if (isset($_SESSION['success_message'])): ?>
+1393:                <?php if (isset($_SESSION['error_message'])): ?>
+1402:                <?php if (empty($profile['university']) || empty($profile['phone'])): ?>
+1419:                <?php if (isset($profile['verification_status']) && $profile['verification_status'] === 'pending'): ?>
+1425:                <?php elseif (isset($profile['verification_status']) && $profile['verification_status'] === 'rejected'): ?>
+1658:                                                                <?php if ($task['priority'] === 'high'): ?>
+1662:                                                                <?php elseif ($task['priority'] === 'medium'): ?>
+1675:                                                                <?php if (isset($task['practice_type'])): ?>
+1707:                                                        <?php if ($task['due_date']): ?>
+1717:                                                                    if ($days > 0): ?>
+1719:                                                                    <?php elseif ($hours > 0): ?>
+1724:                                                                <?php elseif ($timeLeft < 0 && $task['status'] !== 'completed'): ?>
+1729:                                                        <?php if ($task['updated_at'] && $task['updated_at'] !== $task['created_at']): ?>
+1738:                                                    <?php if ($task['feedback']): ?>
+1749:                                                        <?php if ($task['status'] !== 'completed'): ?>
+1899:                                                    <?php if ($assignment['due_date']): ?>
+1909:                                                                if ($days > 0): ?>
+1911:                                                                <?php elseif ($hours > 0): ?>
+1916:                                                            <?php elseif ($timeLeft < 0 && $assignment['status'] !== 'completed'): ?>
+1928:                                                        <?php if ($assignment['updated_at'] && $assignment['updated_at'] !== $assignment['created_at']): ?>
+1938:                                                <?php if ($assignment['feedback']): ?>
+1949:                                                    <?php if ($assignment['status'] === 'pending'): ?>
+1955:                                                    <?php if ($assignment['status'] === 'in_progress'): ?>
+1961:                                                    <?php if ($assignment['status'] !== 'completed'): ?>
+2091:                                <?php if (empty($announcements)): ?>

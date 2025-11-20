@@ -1,0 +1,1 @@
+'Total lawyers: ' . $result- . PHP_EOL;
